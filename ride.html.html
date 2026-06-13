@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><link rel="stylesheet" href="style.css"></head>
+<body><div class="card"><h2>Select Ride</h2>
+<button onclick="go('Bike')">🏍 Bike ₹79</button>
+<button onclick="go('Auto')">🛺 Auto ₹129</button>
+<button onclick="go('Cab')">🚕 Cab ₹249</button>
+</div><script>
+function go(t){localStorage.setItem('ride',t);location='driver.html';}
+</script></body></html>
